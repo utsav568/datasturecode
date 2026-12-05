@@ -31,7 +31,7 @@ Node* construct(int arr[],int n){
            if(Left!=NULL)q.push(Left);
            if(Right!=NULL)q.push(Right);
            i+=2;
-           j+=2;
+           j+=2; 
         
     }
     return root;
